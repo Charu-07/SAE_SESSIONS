@@ -1,0 +1,48 @@
+body{
+    background-image: url("image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h2{
+    text-align: center;
+}
+.back{
+    margin-top: 5%;
+    padding: 15px;
+    /* justify-self: center;
+    align-self: center; */
+    margin: 100px 30px;
+    background: rgba(255, 255, 255, 0.2); /* semi-transparent */
+  backdrop-filter: blur(10px); /* blurs content behind */
+  -webkit-backdrop-filter: blur(10px); /* for Safari */
+  border-radius: 10px;
+  color: #000;
+    height: 50%;
+    width: 40%;
+}
+  #togglePassword {
+    margin-left: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+label{
+  margin: 20px;
+    padding: 10px;  
+}
+input{
+    margin: 10px 20px;
+    padding: 10px; 
+    width: 88%;
+    background-color: rgba(255, 255, 255, 0.352);
+}
+.btn{
+    justify-self: center;
+    text-align: center;
+}
+
+button{
+    padding: 7px 20px;
+    border-radius: 10px;
+    justify-self: center;
+}
